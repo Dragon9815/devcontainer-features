@@ -1,0 +1,17 @@
+{
+    "id": "claude-config",
+    "version": "1.0.0",
+    "name": "Persistent Claude Code config",
+    "description": "Keeps Claude Code's login, settings and session history in a Docker volume shared by all dev containers, so they survive rebuilds.",
+    "documentationURL": "https://github.com/Dragon9815/devcontainer-features/tree/main/src/claude-config",
+    "mounts": [
+        {
+            "source": "claude-code-config",
+            "target": "/opt/claude-config",
+            "type": "volume"
+        }
+    ],
+    "containerEnv": {
+        "CLAUDE_CONFIG_DIR": "/opt/claude-config"
+    }
+}
